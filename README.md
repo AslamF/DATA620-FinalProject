@@ -6,7 +6,7 @@ The Quran was revealed over 23 years in two settings. In **Mecca**, the Muslims 
 
 > Scholars describe the shift. This project measures it.
 
-![Average verse length in each surah](images/verse_length_by_surah.png)
+![Average verse length in each surah](verse_length_by_surah.png)
 
 ---
 
@@ -44,7 +44,7 @@ Comparing word rates per 1,000 words:
 - **Medinan:** *fight, hypocrites, wives, women, spend, lawful, covenant*. These cover war, community, family law and charity.
 - **Meccan:** *Pharaoh, destroyed, warn, criminals, woe, denied, created*. These cover prophet stories, warnings and creation.
 
-![Words that set Meccan and Medinan apart](images/distinctive_words.png)
+![Words that set Meccan and Medinan apart](distinctive_words.png)
 
 Common word pairs tell the same story. Meccan surahs repeat *heavens–earth*, *day–resurrection* and *Moses–said*. Medinan surahs repeat *fear–Allah*, *Allah–messenger* and *cause–Allah*.
 
@@ -54,12 +54,12 @@ LDA sorted the verses into 6 topics without being told which verses were Meccan 
 - **Believers' conduct** rises the most in Medinan (**11% → 19%**).
 - **Creation** and **Revelation** appear at similar levels in both.
 
-![Share of verses in each topic](images/topics.png)
+![Share of verses in each topic](topics.png)
 
 ### 4. Tone
 Using VADER sentiment, Medinan verses carry more emotion: fewer are neutral (**14%** vs. **31%**), and more are positive and negative.
 
-![Tone of verses](images/tone.png)
+![Tone of verses](tone.png)
 
 ### 5. The cast of prophets changes
 A network links two figures when they appear in the same surah. Overall, **Moses** is the most central figure, followed by Noah and Abraham.
@@ -67,7 +67,7 @@ A network links two figures when they appear in the same surah. Overall, **Moses
 - **Medinan:** **Mary** and **Jesus** move to the center, as the Quran addresses the People of the Book.
 - **8 prophets appear only in Meccan surahs:** Hud, Salih, Shu'ayb, Joseph, Idrees, Elias, Elisha and Dhul-Kifl.
 
-![Meccan vs. Medinan prophet networks](images/meccan_vs_medinan_networks.png)
+![Meccan vs. Medinan prophet networks](meccan_vs_medinan_networks.png)
 
 ### 6. A computer can tell them apart
 A Naive Bayes model trained on 75% of the verses guessed the other 25% correctly **84%** of the time, beating the **74%** baseline of always guessing "Meccan."
@@ -96,7 +96,7 @@ A Naive Bayes model trained on 75% of the verses guessed the other 25% correctly
 Final_Project_Meccan_Medinan.ipynb   # full analysis
 quran_dataset.csv                    # verse labels (Meccan/Medinan)
 sahih.txt                            # Sahih International English text
-images/                              # charts used in this README
+*.png                                # charts used in this README
 README.md
 ```
 
